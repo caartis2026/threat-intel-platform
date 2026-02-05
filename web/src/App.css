@@ -1,0 +1,151 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f7fa;
+}
+.container {
+  max-width: 1200px;   /* controls dashboard width */
+  margin: 0 auto;      /* centers the column */
+  padding: 2rem;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.pagination button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+
+.refresh-btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  background-color: #ff69b4;
+  color: white;
+}
+
+.refresh-btn:hover:not(:disabled) {
+  background-color: #ff4fa3;
+}
+
+.refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.controls label {
+  font-weight: bold;
+}
+
+.controls select {
+  padding: 0.4rem 0.6rem;
+  font-size: 1rem;
+}
+
+
+.cve-table {
+  width: 100%;
+  max-width: 1000px;   /* tweak: 900–1100 is a good range */
+  border-collapse: collapse;
+}
+
+/* THIS centers the table */
+.table-container {
+  display: flex;
+  justify-content: center;
+}
+
+/* Optional but recommended */
+table {
+  width: 900px;       /* or max-width: 100% */
+  border-collapse: collapse;
+}
+
+.title {
+  color: hotpink;       /* or pink, deeppink, #ff69b4 */
+  text-align: center;   /* keeps it centered */
+}
+
+
+/* Centers the table horizontally */
+
+
+/* Optional but recommended */
+
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+
+
+th,
+td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background-color: #1f2933;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* Severity coloring */
+.severity.low {
+  color: green;
+  font-weight: bold;
+}
+
+.severity.medium {
+  color: orange;
+  font-weight: bold;
+}
+
+.severity.high {
+  color: red;
+  font-weight: bold;
+}
+
+.severity.critical {
+  color: darkred;
+  font-weight: bold;
+}
+
+
+.cve-table {
+  width: 100%;
+  max-width: 900px;
+  border-collapse: collapse;
+}
